@@ -1,0 +1,60 @@
+# Changelog
+
+Every change to the Pixel Peak Tools home page is listed here, newest first.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
+version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.3.0] - 2026-12-12
+
+### Changed
+- The cursor is a round artist's paintbrush again, now held the right way: bristles
+  up and pointing to where you click, handle down.
+- The paint stroke under a link button sits a little closer to the button, so it
+  no longer touches the row below when buttons wrap onto two lines.
+- Treasure Trail's description now says you can search by ZIP code or city and
+  state, matching the app.
+
+### Added
+- A "What's new" link in the footer that opens this change log.
+- `CODE_OF_CONDUCT.md`, based on the Contributor Covenant 2.0.
+- `.github/dependabot.yml`, so Dependabot checks GitHub Actions for updates each week.
+- `CHANGELOG.md` (this file).
+
+### Fixed
+- Added the missing space after "Found a security problem?" so screen readers and
+  copied text no longer run the two sentences together.
+
+## [1.2.0] - 2026-12-12
+
+### Added
+- A flat wall-painting brush as the mouse cursor.
+- Pointing at a link button (menu links, the two top buttons, the app chips, and
+  each app's "Open" and "See the code" buttons) paints a colored brush stroke
+  under it. Each app's buttons use that app's color. The stroke also shows when
+  moving through the page with the keyboard.
+
+### Removed
+- The old background color change when pointing at those buttons.
+- The 1.1.0 cursor and text-selection effect.
+
+## [1.1.0] - 2026-12-12
+
+### Added
+- A round paintbrush cursor, and a painted stroke under selected text in place of
+  the usual highlight. Both were removed in 1.2.0 at the owner's request.
+
+## [1.0.0] - 2026-12-12
+
+### Added
+- First release of the home page: an acrylic-paint-on-canvas design listing
+  Buck Watch, Pit Wall, Pressroom PDF, Treasure Trail and Fore Less, each with
+  an "Open" button and a "See the code" link.
+- "Fun, friendly and safe" promises, a contact section with each app's email
+  address, and a private security contact.
+- A back-to-top button.
+- Custom domain pixelpeaktools.com on GitHub Pages.
+
+[1.3.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/989ef7f...main
+[1.2.0]: https://github.com/KabobSaget/pixelpeaktools-site/commit/989ef7f
+[1.1.0]: https://github.com/KabobSaget/pixelpeaktools-site/commit/5364f0b
+[1.0.0]: https://github.com/KabobSaget/pixelpeaktools-site/commit/5224cda

@@ -1,0 +1,11 @@
+# Dependabot version updates for this repository.
+# The site itself is plain HTML with no packages, so the only thing to watch is
+# GitHub Actions. Dependabot looks in .github/workflows and opens a pull request
+# when an action used there has a newer version.
+# Reference: https://docs.github.com/en/code-security/dependabot/working-with-dependabot/dependabot-options-reference
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

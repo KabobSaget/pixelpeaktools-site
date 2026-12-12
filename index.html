@@ -108,15 +108,15 @@ footer nav a{font-weight:700;color:var(--soft)}
  .contact{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:480px){.dabs{grid-template-columns:minmax(0,1fr)}.mark{white-space:normal}}
-/* wall-brush cursor and paint-stroke hover on link buttons */
-@media (pointer:fine){html{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg transform='rotate%2835 16 16%29'%3E%3Crect x='13' y='0' width='6' height='12' rx='3' fill='%23fff' stroke='%23fff' stroke-width='3'/%3E%3Crect x='10' y='11' width='12' height='7' rx='1' fill='%23fff' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M10 18h12l-.6 10.5H10.6z' fill='%23fff' stroke='%23fff' stroke-width='3'/%3E%3Crect x='13' y='0' width='6' height='12' rx='3' fill='%23c98a4b' stroke='%231B1F3B' stroke-width='1'/%3E%3Crect x='10' y='11' width='12' height='7' rx='1' fill='%23c3c8d4' stroke='%231B1F3B' stroke-width='1'/%3E%3Cpath d='M10 18h12l-.6 10.5H10.6z' fill='%23f1d9a8' stroke='%231B1F3B' stroke-width='1'/%3E%3Ccircle cx='16' cy='3.6' r='1.3' fill='%231B1F3B'/%3E%3Cpath d='M10 13.2h12M10 15.8h12' stroke='%238d93a6' stroke-width='.8'/%3E%3Cpath d='M10.4 23h11.2l-.2 5.5H10.6z' fill='%23FF6B5B'/%3E%3Cpath d='M13 18.5v9M16 18.5v9M19 18.5v9' stroke='%231B1F3B' stroke-opacity='.25' stroke-width='.6'/%3E%3C/g%3E%3C/svg%3E") 9 26,auto}input,textarea,select{cursor:text}}
+/* paintbrush cursor and paint-stroke hover on link buttons */
+@media (pointer:fine){html{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg transform='rotate%28-45 16 16%29'%3E%3Cpath d='M16 1.2C14.5 4 13.3 7.2 13.4 10.2h5.2C18.7 7.2 17.5 4 16 1.2z' fill='%23fff' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M13.3 10.2h5.4v5.2h-5.4z' fill='%23fff' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M13.5 15.4 13.1 20.5C13.3 25.2 14.5 28.8 16 30.8c1.5-2 2.7-5.6 2.9-10.3l-.4-5.1z' fill='%23fff' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M13.5 15.4 13.1 20.5C13.3 25.2 14.5 28.8 16 30.8c1.5-2 2.7-5.6 2.9-10.3l-.4-5.1z' fill='%231B1F3B'/%3E%3Cpath d='M14.6 17v6.5' stroke='%23fff' stroke-opacity='.45' stroke-width='.9' stroke-linecap='round'/%3E%3Cpath d='M13.3 10.2h5.4v5.2h-5.4z' fill='%23c3c8d4' stroke='%231B1F3B' stroke-width='.8'/%3E%3Cpath d='M13.3 12.1h5.4M13.3 13.6h5.4' stroke='%238d93a6' stroke-width='.7'/%3E%3Cpath d='M16 1.2C14.5 4 13.3 7.2 13.4 10.2h5.2C18.7 7.2 17.5 4 16 1.2z' fill='%23f1d9a8' stroke='%231B1F3B' stroke-width='.8' stroke-linejoin='round'/%3E%3Cpath d='M16 1.2C15.1 2.9 14.4 4.6 14 6.4h4C17.6 4.6 16.9 2.9 16 1.2z' fill='%23FF6B5B'/%3E%3C/g%3E%3C/svg%3E") 5 5,auto}input,textarea,select{cursor:text}}
 nav a,.btn,.acts a,.chips a{position:relative}
-nav a::after,.btn::after,.acts a::after,.chips a::after{content:"";position:absolute;left:8%;right:8%;bottom:-11px;height:9px;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.28) 0 1px,transparent 1px 3px),linear-gradient(180deg,transparent 55%,rgba(27,31,59,.18)),var(--sc,var(--coral));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M6 8C48 3 128 2 190 4l7 2-5 2 6 2-7 2 4 3-12 2C128 19 54 19 10 17L3 15l5-2-6-2 7-2z'/%3E%3Cpath d='M196 4h4v1h-4zM195 16h5v1h-5z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M6 8C48 3 128 2 190 4l7 2-5 2 6 2-7 2 4 3-12 2C128 19 54 19 10 17L3 15l5-2-6-2 7-2z'/%3E%3Cpath d='M196 4h4v1h-4zM195 16h5v1h-5z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;clip-path:inset(0 100% 0 0);transition:clip-path .35s ease-out}
+nav a::after,.btn::after,.acts a::after,.chips a::after{content:"";position:absolute;left:8%;right:8%;bottom:-10px;height:8px;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.28) 0 1px,transparent 1px 3px),linear-gradient(180deg,transparent 55%,rgba(27,31,59,.18)),var(--sc,var(--coral));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M6 8C48 3 128 2 190 4l7 2-5 2 6 2-7 2 4 3-12 2C128 19 54 19 10 17L3 15l5-2-6-2 7-2z'/%3E%3Cpath d='M196 4h4v1h-4zM195 16h5v1h-5z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M6 8C48 3 128 2 190 4l7 2-5 2 6 2-7 2 4 3-12 2C128 19 54 19 10 17L3 15l5-2-6-2 7-2z'/%3E%3Cpath d='M196 4h4v1h-4zM195 16h5v1h-5z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;clip-path:inset(0 100% 0 0);transition:clip-path .35s ease-out}
 nav a::after{bottom:3px;left:12px;right:12px;height:8px;mix-blend-mode:multiply}
 @media (hover:hover){nav a:hover::after,.btn:hover::after,.acts a:hover::after,.chips a:hover::after{clip-path:inset(0 0 0 0)}}
 nav a:focus-visible::after,.btn:focus-visible::after,.acts a:focus-visible::after,.chips a:focus-visible::after{clip-path:inset(0 0 0 0)}
 header nav a:nth-child(1){--sc:var(--teal)}header nav a:nth-child(2){--sc:var(--coral)}header nav a:nth-child(3){--sc:var(--gold)}
-footer nav a:nth-child(1){--sc:var(--blue)}footer nav a:nth-child(2){--sc:var(--lav)}
+footer nav a:nth-child(1){--sc:var(--blue)}footer nav a:nth-child(2){--sc:var(--teal)}footer nav a:nth-child(3){--sc:var(--lav)}
 .btn.main{--sc:var(--coral)}.btn.alt{--sc:var(--gold)}.acts a,.chips a{--sc:var(--c)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -243,7 +243,7 @@ footer nav a:nth-child(1){--sc:var(--blue)}footer nav a:nth-child(2){--sc:var(--
     <div class="info">
       <h3>Treasure Trail</h3>
       <p class="line">Find estate sales and garage sales near you.</p>
-      <p>Search by ZIP code or city, map your stops, get directions and plan a fun day of treasure hunting. Hosts can post their own sales for free.</p>
+      <p>Search by ZIP code or city and state, map your stops, get directions and plan a fun day of treasure hunting. Hosts can post their own sales for free.</p>
       <div class="acts"><a class="go" href="https://treasuretrail.pixelpeaktools.com/">Open Treasure Trail</a><a class="src" href="https://github.com/KabobSaget/treasure-trail">See the code</a></div>
     </div>
   </article>
@@ -284,7 +284,7 @@ footer nav a:nth-child(1){--sc:var(--blue)}footer nav a:nth-child(2){--sc:var(--
   <div>
     <h2>Say hello</h2>
     <p>Have a question or an idea for one of the apps? Email that app directly. Every message reaches a real person.</p>
-    <div class="safe"><b>Found a security problem?</b>Please report it privately to <a href="mailto:security@pixelpeaktools.com">security@pixelpeaktools.com</a>.</div>
+    <div class="safe"><b>Found a security problem?</b> Please report it privately to <a href="mailto:security@pixelpeaktools.com">security@pixelpeaktools.com</a>.</div>
   </div>
   <ul class="mails"><li><span>Buck Watch</span><a href="mailto:buckwatch@pixelpeaktools.com">buckwatch@pixelpeaktools.com</a></li><li><span>Pit Wall</span><a href="mailto:pitwall@pixelpeaktools.com">pitwall@pixelpeaktools.com</a></li><li><span>Pressroom PDF</span><a href="mailto:pressroom@pixelpeaktools.com">pressroom@pixelpeaktools.com</a></li><li><span>Treasure Trail</span><a href="mailto:treasuretrail@pixelpeaktools.com">treasuretrail@pixelpeaktools.com</a></li><li><span>Fore Less</span><a href="mailto:foreless@pixelpeaktools.com">foreless@pixelpeaktools.com</a></li></ul>
 </section>
@@ -292,7 +292,7 @@ footer nav a:nth-child(1){--sc:var(--blue)}footer nav a:nth-child(2){--sc:var(--
 <footer>
   <a class="brand" href="#top"><img src="icons/pixelpeak-tools.svg" width="32" height="32" alt="">Pixel Peak Tools</a>
   <span>© 2026 Pixel Peak Tools</span>
-  <nav aria-label="Footer"><a href="https://github.com/KabobSaget">All projects on GitHub</a><a href="#top">Back to top</a></nav>
+  <nav aria-label="Footer"><a href="https://github.com/KabobSaget">All projects on GitHub</a><a href="https://github.com/KabobSaget/pixelpeaktools-site/blob/main/CHANGELOG.md">What's new</a><a href="#top">Back to top</a></nav>
 </footer>
 </div>
 
