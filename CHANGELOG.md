@@ -9,8 +9,12 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 ### Changed
 - Redrew the paintbrush cursor so it no longer looks like a pen: a wooden handle
   that tapers to a point, a silver crimped ferrule, and wider cream bristles
-  dipped in coral paint. It is larger (48 pixels) and still points up-left from
-  the bristles, with the handle down.
+  dipped in coral paint. It is larger (48 pixels), with the bristles pointing
+  up-left to where you click and the handle down.
+
+### Security
+- Turned on Enforce HTTPS in GitHub Pages now that GitHub has issued the
+  certificate. Visits to http:// and www now move to https://pixelpeaktools.com.
 
 ## [1.3.1] - 2026-12-12
 
