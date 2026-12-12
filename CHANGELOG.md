@@ -4,6 +4,13 @@ Every change to the Pixel Peak Tools home page is listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-12
+
+### Changed
+- The code of conduct now asks people to report conduct concerns to
+  conduct@pixelpeaktools.com instead of the security address. Security problems
+  still go to security@pixelpeaktools.com.
+
 ## [1.3.0] - 2026-12-12
 
 ### Changed
@@ -54,7 +61,8 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - A back-to-top button.
 - Custom domain pixelpeaktools.com on GitHub Pages.
 
-[1.3.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/989ef7f...main
+[1.3.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/742f204...main
+[1.3.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/989ef7f...742f204
 [1.2.0]: https://github.com/KabobSaget/pixelpeaktools-site/commit/989ef7f
 [1.1.0]: https://github.com/KabobSaget/pixelpeaktools-site/commit/5364f0b
 [1.0.0]: https://github.com/KabobSaget/pixelpeaktools-site/commit/5224cda

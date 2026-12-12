@@ -15,6 +15,6 @@ The home page for Pixel Peak Tools, a small family of free, fun and safe web too
 This site is a single static page (`index.html`) served by GitHub Pages.
 
 - **What's new:** see [CHANGELOG.md](CHANGELOG.md). Every update gets an entry there.
-- **Code of conduct:** see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- **Code of conduct:** see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Report conduct concerns to conduct@pixelpeaktools.com.
 - **Updates:** Dependabot checks for GitHub Actions updates each week ([.github/dependabot.yml](.github/dependabot.yml)).
 - **Security:** please report security problems privately to security@pixelpeaktools.com.
