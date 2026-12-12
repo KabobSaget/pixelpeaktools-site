@@ -114,6 +114,14 @@ footer nav a{font-weight:700;color:var(--soft)}
  .contact{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:480px){.dabs{grid-template-columns:minmax(0,1fr)}.mark{white-space:normal}}
+/* paintbrush cursor and brush-stroke selection */
+@media (pointer:fine){html{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg stroke='%23fff' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round' fill='%23fff'%3E%3Cpath d='M30 2 19.5 12.5' stroke-width='6.5'/%3E%3Cpath d='M19.5 12.5 15 17' stroke-width='8'/%3E%3Cpath d='M13 15C10 19 6 24 3 29c5-3 10-7 14-10z'/%3E%3C/g%3E%3Cpath d='M30 2 19.5 12.5' stroke='%231B1F3B' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M19.5 12.5 15 17' stroke='%23c3c8d4' stroke-width='5.5'/%3E%3Cpath d='M18.4 13.6 16.2 15.8' stroke='%238d93a6' stroke-width='5.5'/%3E%3Cpath d='M13 15C10 19 6 24 3 29c5-3 10-7 14-10z' fill='%23FF6B5B' stroke='%231B1F3B' stroke-width='1' stroke-linejoin='round'/%3E%3Cpath d='M11.5 19.5C9.5 22 7.5 24.5 6 26.5' stroke='%23FFC93C' stroke-width='1.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E") 3 29,auto}a,button,label,summary,[role=button]{cursor:pointer}input,textarea,select,[contenteditable]{cursor:text}}
+html.paint-select ::selection{background:transparent}
+html.paint-select ::-moz-selection{background:transparent}
+html.paint-select input::selection,html.paint-select textarea::selection{background:#ffd9d4}
+.sel-layer{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;z-index:4}
+.sel-layer svg{position:absolute;display:block;overflow:visible;mix-blend-mode:multiply}
+@media print{.sel-layer{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -304,6 +312,85 @@ footer nav a{font-weight:700;color:var(--soft)}
     scrollTo({top: 0, behavior: still.matches ? 'auto' : 'smooth'});
     document.querySelector('.brand').focus({preventScroll: true});
   });
+}
+</script>
+<script>
+{
+  // Paint a brush stroke under selected text instead of the usual highlight.
+  const fc = matchMedia('(forced-colors: active)');
+  if (!fc.matches && window.getSelection && document.createRange) {
+    const colors = ['#FF6B5B', '#2EC4B6', '#FFC93C', '#3A86FF', '#B08CFF'];
+    let turn = -1, had = false, queued = false;
+    const layer = document.createElement('div');
+    layer.className = 'sel-layer';
+    layer.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(layer);
+    document.documentElement.classList.add('paint-select');
+    const ns = 'http://www.w3.org/2000/svg';
+
+    const textRects = range => {
+      const out = [];
+      const add = r => { for (const b of r.getClientRects()) if (b.width > 1 && b.height > 1) out.push(b); };
+      const root = range.commonAncestorContainer;
+      if (root.nodeType === 3) { add(range); return out; }
+      const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode: n => n.data.trim() && range.intersectsNode(n) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
+      });
+      let n;
+      while ((n = walk.nextNode()) && out.length < 400) {
+        if (n.parentElement && n.parentElement.closest('.sel-layer,svg,script,style')) continue;
+        const r = document.createRange();
+        r.selectNodeContents(n);
+        if (n === range.startContainer) r.setStart(n, range.startOffset);
+        if (n === range.endContainer) r.setEnd(n, range.endOffset);
+        add(r);
+      }
+      return out;
+    };
+
+    // Join pieces that sit on the same line into one stroke.
+    const lines = rects => {
+      rects.sort((a, b) => a.top - b.top || a.left - b.left);
+      const out = [];
+      for (const r of rects) {
+        const last = out[out.length - 1];
+        if (last && Math.abs(last.bottom - r.bottom) < r.height * .5 && r.left - last.right < 12 && r.right > last.left - 12) {
+          last.left = Math.min(last.left, r.left); last.right = Math.max(last.right, r.right);
+          last.height = Math.max(last.height, r.height); last.bottom = Math.max(last.bottom, r.bottom);
+        } else out.push({left: r.left, right: r.right, bottom: r.bottom, height: r.height});
+      }
+      return out;
+    };
+
+    const draw = () => {
+      queued = false;
+      const sel = getSelection();
+      layer.textContent = '';
+      if (!sel.rangeCount || sel.isCollapsed) { had = false; return; }
+      if (!had) { turn = (turn + 1) % colors.length; had = true; }
+      const x0 = scrollX, y0 = scrollY;
+      for (let i = 0; i < sel.rangeCount; i++) {
+        for (const l of lines(textRects(sel.getRangeAt(i)))) {
+          const h = Math.max(7, Math.min(18, l.height * .42));
+          const s = document.createElementNS(ns, 'svg');
+          s.setAttribute('width', l.right - l.left + 10);
+          s.setAttribute('height', h);
+          s.style.left = (l.left + x0 - 5) + 'px';
+          s.style.top = (l.bottom + y0 - h * .8) + 'px';
+          s.style.color = colors[turn];
+          const u = document.createElementNS(ns, 'use');
+          u.setAttribute('href', '#dab');
+          u.setAttribute('width', '100%');
+          u.setAttribute('height', '100%');
+          s.appendChild(u);
+          layer.appendChild(s);
+        }
+      }
+    };
+    const soon = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+    document.addEventListener('selectionchange', soon);
+    addEventListener('resize', soon);
+  }
 }
 </script>
 </body>
