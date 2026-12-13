@@ -10,6 +10,7 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - PictoHarbor, the Snow family's private photo library, as the sixth app, with
   its own card, icon and "Open PictoHarbor" button, and a chip in the top
   section. Its card says that sign-in is by invitation only.
+- PictoHarbor in the README's app list.
 
 ## [1.3.2] - 2026-12-12
 
