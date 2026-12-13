@@ -4,6 +4,19 @@ Every change to the Pixel Peak Tools home page is listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.1] - 2026-12-13
+
+### Fixed
+- PictoHarbor's picture went missing for visitors whose browser still had the
+  1.5.0 page saved, because that page pointed to a picture file that 1.5.0
+  removed. The framed PictoHarbor picture is back on the card and in the link
+  near the top of the page.
+
+### Changed
+- PictoHarbor uses its framed app picture again in place of the snow globe.
+  The snow globe file stays on the site for now so that saved copies of the
+  last version still show a picture.
+
 ## [1.5.0] - 2026-12-13
 
 ### Added
@@ -98,7 +111,8 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - A back-to-top button.
 - Custom domain pixelpeaktools.com on GitHub Pages.
 
-[1.5.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/c287f95...main
+[1.5.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/98df132...main
+[1.5.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/c287f95...98df132
 [1.4.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/86bab5b...c287f95
 [1.3.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3cc79a5...86bab5b
 [1.3.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/742f204...3cc79a5
