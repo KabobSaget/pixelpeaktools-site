@@ -4,6 +4,15 @@ Every change to the Pixel Peak Tools home page is listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0] - 2026-12-13
+
+### Added
+- Painting tools scattered among the paint spills: house-painter brushes,
+  artist's brushes, a palette, paint tubes, paint rollers, paint cans and a
+  pencil, all in the site's colors. They sit in the open space beside the text
+  and behind everything else. On phones and other narrow screens they show
+  smaller and lighter so they never get in the way of the words.
+
 ## [1.6.2] - 2026-12-13
 
 ### Added
@@ -134,7 +143,8 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - A back-to-top button.
 - Custom domain pixelpeaktools.com on GitHub Pages.
 
-[1.6.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3268eec...main
+[1.7.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/1976147...main
+[1.6.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3268eec...1976147
 [1.6.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/e44445d...3268eec
 [1.6.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/ba59f06...e44445d
 [1.5.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/98df132...ba59f06
