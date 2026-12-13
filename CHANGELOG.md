@@ -4,6 +4,13 @@ Every change to the Pixel Peak Tools home page is listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.2] - 2026-12-13
+
+### Added
+- More spilled paint: 18 new spills in the same gold, coral, teal, blue and
+  lavender, for 40 in all. Most of the new ones sit in the open space beside
+  the text, so every word still reads clearly.
+
 ## [1.6.1] - 2026-12-13
 
 ### Changed
@@ -127,7 +134,8 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - A back-to-top button.
 - Custom domain pixelpeaktools.com on GitHub Pages.
 
-[1.6.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/e44445d...main
+[1.6.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3268eec...main
+[1.6.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/e44445d...3268eec
 [1.6.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/ba59f06...e44445d
 [1.5.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/98df132...ba59f06
 [1.5.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/c287f95...98df132
