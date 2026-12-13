@@ -4,6 +4,23 @@ Every change to the Pixel Peak Tools home page is listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-12-13
+
+### Added
+- pictoharbor@pixelpeaktools.com in the contact list. Mail to it forwards to
+  the brand inbox through Cloudflare Email Routing.
+
+### Changed
+- The small paint dots around each app's picture are now hand-painted doodles:
+  ink splats, a smiling buddy, stars, a triangle, planets, a rocket, a race car,
+  a van, a paper plane, a golf flag, a sailboat, a snowflake and a heart. Each
+  app has its own set.
+- PictoHarbor's picture is now a snow globe with three little photos inside,
+  in place of the mountain picture.
+
+### Removed
+- The old PictoHarbor picture file, which the page no longer uses.
+
 ## [1.4.0] - 2026-12-13
 
 ### Added
@@ -81,7 +98,8 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - A back-to-top button.
 - Custom domain pixelpeaktools.com on GitHub Pages.
 
-[1.4.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/86bab5b...main
+[1.5.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/c287f95...main
+[1.4.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/86bab5b...c287f95
 [1.3.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3cc79a5...86bab5b
 [1.3.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/742f204...3cc79a5
 [1.3.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/989ef7f...742f204
