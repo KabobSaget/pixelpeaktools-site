@@ -4,6 +4,13 @@ Every change to the Pixel Peak Tools home page is listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2026-12-13
+
+### Added
+- PictoHarbor, the Snow family's private photo library, as the sixth app, with
+  its own card, icon and "Open PictoHarbor" button, and a chip in the top
+  section. Its card says that sign-in is by invitation only.
+
 ## [1.3.2] - 2026-12-12
 
 ### Changed
@@ -73,7 +80,8 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - A back-to-top button.
 - Custom domain pixelpeaktools.com on GitHub Pages.
 
-[1.3.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3cc79a5...main
+[1.4.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/86bab5b...main
+[1.3.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3cc79a5...86bab5b
 [1.3.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/742f204...3cc79a5
 [1.3.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/989ef7f...742f204
 [1.2.0]: https://github.com/KabobSaget/pixelpeaktools-site/commit/989ef7f
