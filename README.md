@@ -19,3 +19,7 @@ This site is a single static page (`index.html`) served by GitHub Pages.
 - **Code of conduct:** see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Report conduct concerns to conduct@pixelpeaktools.com.
 - **Updates:** Dependabot checks for GitHub Actions updates each week ([.github/dependabot.yml](.github/dependabot.yml)).
 - **Security:** please report security problems privately to security@pixelpeaktools.com.
+
+## License
+
+[MIT](LICENSE) © 2026 KabobSaget

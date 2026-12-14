@@ -4,6 +4,12 @@ Every change to the Pixel Peak Tools home page is listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.1] - 2026-12-14
+
+### Added
+- MIT License ([LICENSE](LICENSE)), the same license Fore Less uses. Anyone may
+  reuse the site's code as long as they keep the copyright and license notice.
+
 ## [1.7.0] - 2026-12-13
 
 ### Added
@@ -143,7 +149,8 @@ version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 - A back-to-top button.
 - Custom domain pixelpeaktools.com on GitHub Pages.
 
-[1.7.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/1976147...main
+[1.7.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/52d3533...main
+[1.7.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/1976147...52d3533
 [1.6.2]: https://github.com/KabobSaget/pixelpeaktools-site/compare/3268eec...1976147
 [1.6.1]: https://github.com/KabobSaget/pixelpeaktools-site/compare/e44445d...3268eec
 [1.6.0]: https://github.com/KabobSaget/pixelpeaktools-site/compare/ba59f06...e44445d
